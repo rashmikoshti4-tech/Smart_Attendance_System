@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+  background-color: #0b0d12;
+  color: #f3f4f6;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.att-card {
+  background: #12161f;
+  border: 1px solid #242b3a;
+  border-radius: 16px;
+}
+
+.att-input {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #2c3547;
+  background: #0b0e14;
+  padding: 10px 12px;
+  font-size: 13px;
+  color: #f9fafb;
+  outline: none;
+}
+
+.att-input:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.16);
+}
+
+.att-btn-primary {
+  width: 100%;
+  border-radius: 10px;
+  border: 0;
+  background: #0284c7;
+  padding: 11px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.att-btn-primary:hover:not(:disabled) {
+  background: #0369a1;
+}
+
+.att-qr-frame {
+  border-radius: 14px;
+  border: 3px solid #2c3547;
+  background: #ffffff;
+  padding: 12px;
+}

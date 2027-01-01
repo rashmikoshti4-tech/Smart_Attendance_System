@@ -1,0 +1,145 @@
+ /* @import "tailwindcss";
+
+:root {
+  --bg-page: #121212;
+  --bg-card: #1b1a18;
+  --bg-elevated: #24221f;
+  --bg-input: #0d0d0d;
+  --border-subtle: rgba(205, 178, 122, 0.22);
+  --border-strong: rgba(205, 178, 122, 0.48);
+  --text-main: #f4f0e8;
+  --text-muted: #b8afa0;
+  --accent: #cdb27a;
+  --accent-secondary: #e2c992;
+  --accent-text: #121212;
+  --accent-soft: rgba(205, 178, 122, 0.16);
+  --glow-1: rgba(205, 178, 122, 0.14);
+  --glow-2: rgba(244, 240, 232, 0.06);
+  --card-shadow:
+    0 24px 60px -28px rgba(0, 0, 0, 0.85),
+    inset 0 1px 0 0 rgba(244, 240, 232, 0.08);
+}
+
+:root[data-theme="light"] {
+  --bg-page: #f5f2eb;
+  --bg-card: #fffdf9;
+  --bg-elevated: #ece6da;
+  --bg-input: #f7f4ed;
+  --border-subtle: rgba(35, 34, 32, 0.14);
+  --border-strong: rgba(35, 34, 32, 0.34);
+  --text-main: #232220;
+  --text-muted: #666058;
+  --accent: #232220;
+  --accent-secondary: #3d3a35;
+  --accent-text: #f5f2eb;
+  --accent-soft: rgba(35, 34, 32, 0.08);
+  --glow-1: rgba(205, 178, 122, 0.18);
+  --glow-2: rgba(35, 34, 32, 0.05);
+  --card-shadow:
+    0 20px 50px -26px rgba(35, 34, 32, 0.16),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.9);
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: "Inter", "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+body {
+  background-image:
+    radial-gradient(ellipse 65% 45% at 15% -5%, var(--glow-1), transparent 70%),
+    radial-gradient(ellipse 55% 40% at 90% 5%, var(--glow-2), transparent 70%);
+} 
+ */
+ 
+
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --bg-page: #121212;
+  --bg-card: #181715;
+  --bg-elevated: #22201d;
+  --bg-input: #0d0d0c;
+  --border-subtle: rgba(205, 178, 122, 0.2);
+  --border-strong: rgba(205, 178, 122, 0.46);
+  --text-main: #f3efe6;
+  --text-muted: #b3a998;
+  --accent: #cdb27a;
+  --accent-secondary: #dfc690;
+  --accent-text: #121212;
+  --accent-soft: rgba(205, 178, 122, 0.15);
+  --glow-1: rgba(205, 178, 122, 0.12);
+  --glow-2: rgba(243, 239, 230, 0.04);
+  --card-shadow:
+    0 24px 56px -28px rgba(0, 0, 0, 0.88),
+    inset 0 1px 0 0 rgba(243, 239, 230, 0.07);
+  --scrollbar-thumb: rgba(205, 178, 122, 0.28);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg-page: #e4dfd5;
+  --bg-card: #ede9e0;
+  --bg-elevated: #dcd6c9;
+  --bg-input: #e2dcd0;
+  --border-subtle: rgba(41, 37, 33, 0.15);
+  --border-strong: rgba(90, 78, 60, 0.38);
+  --text-main: #292521;
+  --text-muted: #665e54;
+  --accent: #5a4e3c;
+  --accent-secondary: #433a2d;
+  --accent-text: #f3efe6;
+  --accent-soft: rgba(90, 78, 60, 0.11);
+  --glow-1: rgba(154, 134, 98, 0.13);
+  --glow-2: rgba(41, 37, 33, 0.03);
+  --card-shadow:
+    0 14px 32px -24px rgba(41, 37, 33, 0.22),
+    inset 0 1px 0 0 rgba(250, 248, 243, 0.55);
+  --scrollbar-thumb: rgba(90, 78, 60, 0.26);
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: "Inter", "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+body {
+  background-image:
+    radial-gradient(ellipse 65% 45% at 15% -5%, var(--glow-1), transparent 70%),
+    radial-gradient(ellipse 55% 40% at 90% 5%, var(--glow-2), transparent 70%);
+}
+
+::selection {
+  background: var(--accent-soft);
+  color: var(--text-main);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 9999px;
+}
