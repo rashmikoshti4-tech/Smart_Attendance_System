@@ -1,5 +1,3 @@
-# Smart_Attendance_System
-
 # Smart Attendance System
 
 A full-stack smart attendance system with an **Admin Console** and **Student Portal** featuring live QR tokens, GPS geo-fence verification, camera face scan capture, CSV export, and **MongoDB** storage.
